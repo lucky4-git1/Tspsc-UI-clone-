@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telangana Public Service Commission</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <style>
+             /* site map section*/
+            .sitemap{
+                background-color: #2f4058;
+                margin: 0%;
+                padding: 0%;
+                width: 100%;
+                height: 30px;
+                display: flex;
+               justify-content: space-between;
+                
+            }
+            .left-content{
+                padding-left: 10px;
+                width: 80%;
+            }
+            .left-content a{
+                text-decoration: none;
+                color: white;
+                padding-left: 10px;
+            }
+            .right-content{
+                width: 20%;
+                text-align:right;
+            }
+            .right-content a{
+                text-decoration: none;
+                color: white;
+                padding-left: 8px;
+                
+            }
+            /* logo and topbanner section*/
+            .topbanner{
+                width: 100%;
+                height: 100px;
+                display: flex;
+                background-image: url(
+                    https://websitenew.tgpsc.gov.in/img/tspsc_heade-bg.jpg
+                );
+                background-size: cover;
+
+            }
+            .logo img{
+                width: 100px;
+            }
+            .logo-text{
+                font-size: xx-large;
+                padding-top: 40px;
+            }
+            /*navbar section*/
+
+            .nav{
+                background-color: #007bff;
+                height: 60px;
+            }
+            .nav ul{
+                margin: 0%;
+                padding: 0%;
+                padding-top: 5px;
+            }
+            .nav ul li{
+                display: inline-block;
+                
+            }
+            .nav a{
+                    display: block;
+                    padding: 0 20px;
+                    color: aliceblue;
+                    text-decoration: none;
+                    font-size: 15px;
+                    line-height: 50px;
+                }
+                .nav ul ul{
+                    display: none;
+                    position: absolute;
+
+                }
+                .homebox{
+                    background-color: #0d4076;
+                    display: inline-block;
+                }
+                .nav ul li:hover >ul{
+                    display: inherit;
+                    background-color: #0d4076;
+
+                }
+                .nav ul ul li{
+                    width: 270px;
+                    display: list-item;
+                    list-style-type: none;
+                }
+                .nav a:hover{
+                    background: #16427c;
+                    color: black;
+                }
+                /*main banner section*/
+                .main-banner{
+                    width: 100%;
+                    display: flex;
+                }
+                .banner{
+                    width: 70%;
+                }
+                .banner img{
+                    width: 100%;
+                }
+                .sidemenu{
+                    width: 30%;
+                    background-color: rgb(17, 57, 167);
+                    font-size: 18px;
+                }
+                .sidemenu a{
+                    display: block;
+                    text-decoration: none;
+                 color: white;
+                padding: 20px;
+                 border-bottom: 2px dotted white;
+                } 
+                .sidemenu a:hover{
+                    background-color: chartreuse;
+                }  
+                /*links section*/
+                .vtmenu-main{
+                    width: 100%;
+                    display: flex;
+                    color: white;
+                    font-size: medium;
+                    font-family: serif;
+                }
+                .leftmenu{
+                    width: 20%;
+                    
+                }
+                .centermenu{
+                width: 50%;
+                }
+                .rightcontent{
+                    width:30%;
+                }
+                .heading1{
+                    background-color: #007bff;
+                   text-align: center;
+                   
+                    width: 100%;
+                    height: 50px;
+                    margin-right:25px ;
+                }
+                .heading1 h2{
+                    padding-top: 10px;
+                }
+                   .heading2{
+                    width: 100%;
+                    
+                    height: 50px;
+                    background-color: #2c7ed6;
+                    margin-left:15px ;
+                }
+
+                .heading2 h2{
+                    padding-top: 10px;
+                }
+                   .heading3{
+                    width: 90%;
+                    margin-left:25px ;
+                    background-color: #0d4076;
+                    height: 50px;
+                    text-align: center;
+                }
+                .heading3 h2{
+                    padding-top: 10px;
+                }
+                .leftmenu a{
+                    display: block;
+                    padding: 10px;
+                    text-decoration: none;
+                    color: blue;
+                   
+                }
+                .leftmenu i{
+                    color: black;
+                }
+                .leftmenu a:hover{
+                    background-color: rgb(233, 230, 230);
+                }
+                
+                 
+                .centermenu a{
+                    width: 100%;
+                    display: block;
+                    margin-left: 15px;
+                    padding: 10px;
+                    text-decoration: none;
+                    color: blue;
+                    border-bottom: 1px solid black;
+                    border-left: 1px solid black;
+                    border-right: 1px solid black;
+
+                }
+                 .centermenu a:nth-child(even){
+                    background-color:  rgb(233, 230, 230);
+                }
+                .rightmenu a{
+                    display: block;
+                    padding: 6px;
+                    text-decoration: none;
+                    color: blue;
+                    border-bottom: 1px solid black;
+                    border-left: 1px solid black;
+                    border-right: 1px solid black;
+                    margin-left: 25px;
+                    width: 86%;
+                }
+                .rightmenu i{
+                    color: black;
+                }
+
+                    /* map section*/
+                    
+                .heading1 img{
+                    width: 100%;
+                    padding: 8px;
+                }
+                 /*right menu section*/
+                   .heading-3{
+                    width: 90%;
+                    margin-left:25px ;
+                    background-color:#007bff;
+                    height: 50px;
+                    margin-top: 60px;
+                    text-align: center;
+                }
+                     .heading-3 a{
+                        width: 96%;
+                        color: black;
+                        text-decoration: none;
+                        margin: 0%;
+
+                    
+                }
+                /*hover section*/
+                .leftmenu a:hover{
+                    text-decoration: underline;
+
+                }
+                .rightmenu a:hover{
+                    text-decoration: underline;
+                }
+                .centermenu a:hover{
+                    text-decoration: underline;
+                }
+                /* footer section*/
+                .footer{
+                    width: 100%;
+                    height: 700px;
+                    padding: 0%;
+                    margin: 0%;
+
+                }
+                .blue{
+                    width: 100%;
+                    height: 400px;
+                    background-color: #1c529b;
+                    display: flex;
+                }
+                .blue1,.blue2,.blue3,.blue4,.blue5,.blue6{
+                    width: 16%;
+                }
+                .blue2,.blue3,.blue4,.blue5{
+                    color: white;
+                    margin-left: 30px;
+                    line-height: 25px;
+                    margin-top: 10px;
+                    font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .black{
+                    width: 100%;
+                    height: 300px;
+                    background-color: black;
+                    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                    
+                }
+                .black2,.black3{
+                    height: 100px;
+                    width: 100%;
+                    text-align: center;
+                    
+                }
+                .black1{
+                    height: 50px;
+                    width: 100%;
+                    padding-top: 20px;
+                    text-align: center;
+                }
+                .black1 a{
+                    padding: 30px;
+                    margin-top: 10px;
+                 
+                 
+                    color: white;
+                }
+                .black2 h4{
+                    color: white;
+                }
+                .black2 p{
+                    color: white;
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    font-size: large;
+                }
+                .black3 p{
+                    color: rgb(172, 171, 171);
+                    font-size: smaller;
+                }
+                /*scroll section*/
+                .scroll{
+                    width: 100%;
+                    height: 800px;
+                    display: block;
+                    overflow-y:auto;
+                    overflow-x: hidden;
+                    margin-left: 15px;
+                }
+
+
+        </style>
+</head>
+<body>
+    <!--site map section-->
+
+<div class="sitemap">
+    <div class="left-content">
+    <a href="">Sitemap</a>
+    <a href="">Skip Content</a>
+    </div>
+
+    <div class="right-content">
+        <a href="">A+</a>
+        <a href="">A</a>
+        <a href="">A-</a>
+        <a href="">A</a>
+        <a href="">A</a>
+
+    </div>
+</div>
+
+ <!--logo and topbanner section-->
+
+ <div class="topbanner">
+    <img src="" alt="">
+    <div class="logo">
+        <img src="https://websitenew.tgpsc.gov.in/img/tspsc-logo-min.png" alt="">
+    </div>
+    <div class="logo-text">
+        <a href="">TELANGANA PUBLIC SERVICE COMMISSION</a>
+    </div>
+ </div>
+<!--navbar section-->
+
+<nav class="nav">
+    <ul>
+        <div class="homebox"><li> <a href=""> Home</a></li></div>
+        <li><a href="">History</a></li>
+        <li> <a href=""> Organization</a>
+            <ul>
+                <li><a href="">Present Commission</a></li>
+                <li><a href="">Chairman's Message </a></li>
+                <li><a href=""> Composition of the Commission</a></li>
+            </ul>
+        
+        </li>
+        <li><a href=""> Scheme & Syllabus</a></li>
+        <li><a href=""> RTI Act</a></li>
+        <li><a href=""> Departmental Test Bulletin</a></li>
+        <li><a href=""> Contact Us</a></li>
+    </ul>
+
+</nav>
+
+<!--main banner section-->
+
+<div class="main-banner">
+    <div class="banner">
+        <img src="https://websitenew.tgpsc.gov.in/images/tspsc_slider1.jpg" alt="">
+    </div>
+    <div class="sidemenu">
+        <a href="">One Time Registration</a>
+        <a href="">Edit One-Time Registration</a>
+        <a href="">Notification</a>
+        <a href="">Selection List</a>
+        <a href="">Result,Keys & OMR Downloads</a>
+    </div>
+</div>
+
+<!--links section-->
+
+<div class="vtmenu-main">
+
+    <div class="leftmenu">
+
+        <div class="heading1">
+            <h2>COMMISSION</h2>
+        </div>
+
+        
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp; present Commission</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Chairman's Message</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Former Chairmen/Members</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Functions</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Rules of Procedure</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Constitutional Provisions</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Regulations</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;UPSC / Other PSCs</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Other Important Links</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Official Login(for office use only)</a>
+    
+        <!--map  section-->
+        <div class="heading1">
+            <h2>TELANGANA MAP</h2>
+         <img src="https://websitenew.tgpsc.gov.in/img/TelanganaTourismMapnew.png" alt="">
+
+        </div>
+
+    </div>
+
+
+    <div class="centermenu">
+
+        <div class="heading2">
+            <h2>What's New</h2>
+        </div>
+
+
+
+        <div class="scroll">
+
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp; GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO.28/2022 - 3RD SPELL
+            SCHEDULE OF MEDICAL EXAMINATION FOR ASSESSMENT OF DISABILITY OF HH
+            CANDIDATES - WEB NOTIFICATION</a>
+         <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO: 28/2022 - 3RD SPELL
+        CERTIFICATES VERIFICATION - WEB NOTE</a>
+         <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO: 28/2022 - 3RD SPELL
+        CERTIFICATES VERIFICATION - NOTIFICATION</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO: 28/2022 - 3RD SPELL
+            CERTIFICATES VERIFICATION MATERIAL.</a>
+
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;DEPARTMENTAL TESTS - NOVEMBER 2025 SESSION - NOTIFICATION NO.04/2025 -
+            NOTIFICATION</a>
+         <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE - I IN WOMEN DEVELOPMENT AND
+            CHILD WELFARE DEPARTMENT - NOTIFICATION NO.11/2022, DT:27/08/2022 - MEDICAL
+            EXAMINATION FOR ASSESSMENT OF DISABILITY OF OH CANDIDATES - WEB
+            NOTIFICATION</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE - I IN WOMEN DEVELOPMENT AND
+        CHILD WELFARE DEPARTMENT - NOTIFICATION NO.11/2022, DT:27/08/2022 - MEDICAL
+        EXAMINATION FOR ASSESSMENT OF DISABILITY OF PwD CANDIDATES - WEB
+        NOTIFICATION</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE-I IN WOMEN DEVELOPMENT AND CHILD
+        WELFARE DEPARTMENT - NOTIFICATION NO.11/2022 - 3RD SPELL CERTIFICATES
+        VERIFICATION - VERIFICATION MATERIAL.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE-I IN WOMEN DEVELOPMENT AND CHILD
+            WELFARE DEPARTMENT - NOTIFICATION NO.11/2022 - 3RD SPELL CERTIFICATES
+        VERIFICATION - WEB NOTE.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE-I IN WOMEN DEVELOPMENT AND CHILD
+        WELFARE DEPARTMENT - NOTIFICATION NO.11/2022 - 3RD SPELL CERTIFICATES
+        VERIFICATION NOTIFICATION</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;LAB TECHNICIAN GRADE-II - NOTIFICATION NO.67/2017 - PROVISIONAL SELECTION
+            LIST OF RIM S, ADILABAD AFTER RELINQUISHMENTS - WEB NOTE.</a>
+            <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;LAB TECHNICIAN GRADE-II - NOTIFICATION NO.67/2017 - PROVISIONAL SELECTION
+        NOTIFICATION OF RIM S, ADILABAD AFTER RELINQUISHMENTS.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO.28/2022 - DAY-WISE
+        SCHEDULE OF MEDICAL EXAMINATION FOR ASSESSMENT OF PHYSICAL
+        MEASUREMENTS FOR POST CODE 08 UNDER GROUP-II SERVICES.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;WEB NOTE - CONDUCTING THE VIVA-VOCE PERTAINING TO THE DEPARTMENTAL
+        TEST FOR MAY-2025 SESSION VIDE NOTFN. NO. 03/2025-REG.</a>
+            <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;SCHEDULE - CONDUCTING THE VIVA-VOCE PERTAINING TO THE DEPARTMENTAL
+        TEST FOR MAY-2025 SESSION VIDE NOTFN. NO. 03/2025- -REG.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;HALL TICKET - CONDUCTING THE VIVA-VOCE PERTAINING TO THE DEPARTMENTAL
+        TEST FOR MAY-2025 SESSION VIDE NOTFN. NO. 03/2025- -REG.</a>
+            <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;LAB TECHNICIAN GRADE-II - NOTIFICATION NO.67/2017 - PROVISIONAL SELECTION
+        NOTIFICATION OF RIM S, ADILABAD</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO.28/2022 - 2ND SPELL DAY-
+        WISE SCHEDULE OF MEDICAL EXAMINATION FOR ASSESSMENT OF DISABILITY OF PwD
+        CANDIDATES - WEB NOTIFICATION</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO: 28/2022 - 2ND SPELL
+        CERTIFICATES VERIFICATION MATERIAL.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO: 28/2022 - 2ND SPELL
+        CERTIFICATES VERIFICATION - WEB NOTE.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;GROUP-II SERVICES RECRUITMENT - NOTIFICATION NO: 28/2022 - 2ND SPELL
+    CERTIFICATES VERIFICATION - NOTIFICATION.</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE-I IN WOMEN DEVELOPMENT AND CHILD
+        WELFARE DEPARTMENT - NOTIFICATION NO.11/2022 - 2ND SPELL VERIFICATION OF
+        CERTIFICATES - VERIFICATION MATERIAL</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE-I IN WOMEN DEVELOPMENT AND CHILD
+        WELFARE DEPARTMENT - NOTIFICATION NO.11/2022 - 2ND SPELL CERTIFICATES
+        VERIFICATION - WEB NOTE</a>
+        <a href=""><i class="fa-regular fa-square" style="color: black;"></i> &nbsp; &nbsp;EXTENSION OFFICER (SUPERVISOR) GRADE-I IN WOMEN DEVELOPMENT AND CHILD
+            WELFARE DEPARTMENT - NOTIFICATION NO.11/2022 - 2ND SPELL CERTIFICATES
+        VERIFICATION NOTIFICATION.</a>
+
+            </div>
+
+    </div>
+
+
+    <div class="rightmenu">
+
+        <div class="heading3">
+            <h2>CANDIDATE SERVICES</h2>
+        </div>
+
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Know Your TGPSC ID</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Know Your Hall-Ticket Number</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Download Submitted Application</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Notifications for All Recruitments</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Syllabus</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Departmental Examinations</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Results</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Half Yearly Examination</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;RIMC</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Old Question Papers</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Important Recruitment G.O.s /
+        Instructions</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Certificate Formats for Download</a>
+        <a href=""><i class="fa-solid fa-pen-to-square"></i> &nbsp;Verification of Certificates</a>
+
+        <div class="heading-3">
+            <h2> Complaints</h2>
+
+            <a> vigilance@tgpsc.gov.in
+        Vigilance Cell Number: 9966700339 </a>
+
+        </div>  
+
+        <div class="heading-3">
+            <h2> Quick Links</h2>
+
+            <a> Selected Candidate Marks</a>
+
+        </div>
+        
+       
+
+    </div>
+
+</div>
+<br><br>
+<!-- footer section-->
+ <div class="footer">
+    <div class="blue">
+        <div class="blue1"></div>
+        <div class="blue2">
+            <h2>TGPSC</h2>
+            <hr>
+            <h3 style="color: rgb(0, 225, 255);">Dr. Priyanka Ala, IAS
+                </h3>
+
+            <p>Secretary
+            Telangana Public Service Commission
+            Prathibha Bhavan, M.J.Road,
+            Nampally, Hyderabad - 500001.
+            Fax. No: 040-24747578
+            Telephone No: 040-24747577</p>
+        </div>
+        <div class="blue3">
+            <h2>Call Center</h2>
+            <hr>
+            <p>Telangana Public Service Commission For
+                 any Notification related issues Please
+                  Call Ph: 040-22445566 /
+             040-67445566 (Call Time :10.30 A.M to 5:00 P.M
+              on working days)</p>
+        </div>
+        <div class="blue4">
+            <h2>Technical Team</h2>
+            <hr>
+            <p>r any doubts in Online submission and 
+                download of hall-tickets Call Ph: +91 40 23542185
+                 / 23542187 (Call Time :10:30 A.M to 5:00 P.M)
+                 email to : helpdesk@tgpsc.gov.in</p>
+        </div>
+        <div class="blue5">
+            <h2>Payment Related</h2>
+            <hr>
+            <p>For any queries in Payment Gateway Call 
+                Toll Free Help line Number : 022-2752
+                 3816 Contact email ID
+                 : helpdesk@tgpsc.gov.in</p>
+        </div>
+        <div class="blue6"></div>
+    </div>
+
+    <div class="black">
+        <div class="black1">
+            <a href="">Hyperlinking Policy</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Security Policy</a>
+        </div>
+        <hr>
+        <div class="black2">
+            <h4>2018 © TGPSC., All rights reserved     
+                Designed & Developed by</h4>
+            <p> Sriyuth</p>
+        </div>
+        
+        <div class="black3">
+            <p>Version : 2.1.4 <br>
+                This site is best viewed in 1024 * 768 resolution with latest version
+                 of Chrome, Firefox, Safari and Internet Explorer.</p>
+        </div>
+    </div>
+
+ </div>
+
+</body>
+</html>
